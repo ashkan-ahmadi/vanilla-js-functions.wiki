@@ -1,7 +1,3 @@
-# Math Functions
-
-Here you will find a list of all the math functions available in this package. I have done my best to provide as much information as possible.
-
 All the functions are sorted alphabetically.
 
 <details>
